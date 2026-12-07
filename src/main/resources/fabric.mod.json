@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "cobwebheadrotation",
+  "version": "${version}",
+  "name": "Cobweb Head Rotation",
+  "description": "Rotates the local player's head 180 degrees while a cobweb is selected in the hotbar.",
+  "authors": ["Bliss"],
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": ["cobwebheadrotation.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
